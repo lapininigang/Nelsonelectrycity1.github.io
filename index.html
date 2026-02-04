@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nelson Electricity Inc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <a href="index.html" style="display:flex; align-items:center; gap:12px; color:white; text-decoration:none;">
+                <svg class="logo-svg" viewBox="0 0 100 100">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#cc5d4f;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#f06543;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" class="logo-circle" />
+                    <path d="M55 25 L45 50 L65 50 L35 85 L45 60 L25 60 Z" class="logo-path" />
+                </svg>
+                <span>Nelson Electricity</span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active" data-key="home">Home</a></li>
+                <li><a href="services.html" data-key="services">Services</a></li>
+                <li><a href="about.html" data-key="about">About</a></li>
+                <li><a href="gallery.html" data-key="gallery">Gallery</a></li>
+                <li><a href="contact.html" data-key="contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="lang-switch" id="lang-toggle">ES</div>
+    </header>
+
+    <section class="hero">
+        <h1 data-key="heroTitle">Master Electrician</h1>
+        <p data-key="heroSub">20+ Years Experience | Licensed & Insured</p>
+
+        <div class="hero-badges">
+            <span class="badge">🏠 Residential</span>
+            <span class="badge">🏢 Commercial</span>
+            <span class="badge">🏭 Industrial</span>
+        </div>
+
+        <div class="cta-container">
+            <a href="contact.html" class="btn btn-primary" data-key="ctaContact">Contact Us</a>
+            <a href="gallery.html" class="btn btn-secondary" data-key="ctaWork">View Our Work</a>
+        </div>
+    </section>
+
+    <div class="tape-wrapper">
+        <div class="tape-content" id="tape-content">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
